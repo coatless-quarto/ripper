@@ -7,8 +7,13 @@ website:
   repo-url: https://github.com/coatless-quarto/ripper/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "ripper-animated-logo.svg"
-    logo-alt: "A hexagon logo for the ripper extension."
+    logo:
+      light:
+        path: "ripper-animated-logo.svg"
+        alt: "A hexagon logo for the ripper extension."
+      dark:
+        path: "ripper-animated-logo-dark.svg"
+        alt: "A hexagon logo for the ripper extension."
     style: "floating"
     search: true
     tools:

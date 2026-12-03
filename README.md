@@ -1,4 +1,4 @@
-# ripper <img src="docs/ripper-animated-logo.svg" align ="right" alt="" width ="150"/>
+# ripper <picture><source media="(prefers-color-scheme: dark)" srcset="docs/ripper-animated-logo-dark.svg"><img src="docs/ripper-animated-logo.svg" align ="right" alt="" width ="150"/></picture>
 
 A Quarto extension that automatically extracts code blocks from your documents and splits them by programming language into separate, executable script files.
 
